@@ -1,0 +1,51 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# Squad: Squad Creator Pro
+# Domain: Squad authoring — create, validate, migrate, publish squads
+# Format: AIOX 2.1 (Task-First Architecture)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+aiox:
+  type: squad
+  minVersion: 2.1.0
+
+name: squad-creator-pro
+version: 1.0.0
+short-title: Squad Creator Pro
+description: >-
+  Toolkit para autoria de squads AIOX — analisar, projetar, criar, estender,
+  validar, migrar e publicar squads. Empacota o agente squad-creator e suas
+  tasks como um squad autocontido e distribuível.
+author: Synkra AIOX
+license: UNLICENSED
+slashPrefix: squad-creator-pro
+
+requires:
+  aiox: '>=2.1.0'
+
+tags:
+  - squad
+  - squad-creator
+  - authoring
+  - scaffolding
+  - migration
+  - validation
+  - publishing
+
+components:
+  agents:
+    - squad-creator.md
+  tasks:
+    - squad-creator-analyze.md
+    - squad-creator-design.md
+    - squad-creator-create.md
+    - squad-creator-extend.md
+    - squad-creator-validate.md
+    - squad-creator-migrate.md
+    - squad-creator-publish.md
+    - squad-creator-list.md
+    - squad-creator-download.md
+    - squad-creator-sync-ide-command.md
+    - squad-creator-sync-synkra.md
+
+config:
+  extends: extend
